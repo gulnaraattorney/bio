@@ -372,6 +372,13 @@ dialog.lightbox img { display: block; max-width: 94vw; max-height: 92vh; margin:
 @media (max-width: 700px) { .feature .split { grid-template-columns: minmax(0, 1fr); } .feature-photo.narrow { max-width: 18rem; } }
 .feature .civic { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .feature .civic h3 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
+
+.toplinks { display: flex; gap: 1.25rem; }
+.toplinks a { color: var(--ink); text-decoration: none; border-bottom: 1px solid currentColor; }
+.toplinks a:hover { color: var(--c, var(--accent)); }
+.links { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.75rem 0 0; }
+.pill { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font: 500 .82rem/1 var(--mono); letter-spacing: .04em; transition: background .15s, color .15s; }
+.pill:hover, .pill:focus-visible { background: var(--ink); color: var(--paper); }
 </style>
 </head>
 <body>
@@ -380,6 +387,7 @@ dialog.lightbox img { display: block; max-width: 94vw; max-height: 92vh; margin:
 <header class="top">
 <b>Gulnara Toregeldi</b>
 <span>Attorney · Kazakhstan · UK · U.S.</span>
+<nav aria-label="Profile links" class="toplinks"><a href="https://www.linkedin.com/in/gulnaratoregeldi" rel="noopener" target="_blank">LinkedIn</a><a href="Gulnara-Toregeldi-CV.pdf" target="_blank">CV (PDF)</a></nav>
 </header>
 <section aria-labelledby="top-title" class="hero">
 <div aria-hidden="true" class="glow"></div>
@@ -388,6 +396,11 @@ dialog.lightbox img { display: block; max-width: 94vw; max-height: 92vh; margin:
 <p class="hello" lang="kk"><span>Сәлем.</span><span lang="ru">Привет.</span><span lang="en">Hello.</span></p>
 <h1 id="top-title">A Kazakhstan-qualified attorney with an international legal perspective.</h1>
 <p class="lede">Hi, I'm Gulnara. Licensed to practice law in Kazakhstan, with rights of audience before the AIFC Court, I have practiced, taught and studied across different legal systems. My recent work has included U.S. immigration matters. I work in Kazakh, Russian and English. My story began in a village in Kazakhstan.</p>
+<div class="links" aria-label="Profile links">
+<a class="pill" href="https://www.linkedin.com/in/gulnaratoregeldi" rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.83v1.54h.05c.53-1 1.84-2.07 3.79-2.07 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg>LinkedIn</a>
+<a class="pill" href="Gulnara-Toregeldi-CV.pdf" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Download CV</a>
+<a class="pill" href="mailto:gulnaratoregeldi@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</a>
+</div>
 <div class="record">
 <span class="label">On the record</span>
 <ul>
@@ -638,7 +651,8 @@ dialog.lightbox img { display: block; max-width: 94vw; max-height: 92vh; margin:
 <div class="contact">
 <span id="email">gulnaratoregeldi@gmail.com</span>
 <button id="copy" type="button">Copy email</button>
-<a href="https://linkedin.com/in/gulnaratoregeldi" rel="noopener">LinkedIn</a>
+<a href="https://www.linkedin.com/in/gulnaratoregeldi" rel="noopener" target="_blank">LinkedIn</a>
+<a href="Gulnara-Toregeldi-CV.pdf" target="_blank">CV (PDF)</a>
 </div>
 <p class="langs" lang="en">Kazakh, Russian, English.</p>
 </div>
